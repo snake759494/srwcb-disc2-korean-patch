@@ -1,0 +1,27 @@
+{
+  "version": "v1.0",
+  "game": "Super Robot Taisen - Complete Box (Japan) (Disc 2) (History of Super Robot Wars) SLPS-02071",
+  "patches": [
+    {
+      "xdelta": "SRWCB_Disc2_KO_v1.0.xdelta",
+      "xdelta_hash": {
+        "size": 25614084,
+        "md5": "7199f5304bf2cc86506d059b59108809",
+        "sha1": "557d86caf575ba4f85e6ffaf096910115dfa967c",
+        "sha256": "cbe647f70c6965348c97a482932e375a739f89664eb83bbe5715bdb1a45e2061"
+      },
+      "source": {
+        "size": 642105408,
+        "md5": "7cbfbaa2543d425e08ad649494714f3f",
+        "sha1": "65ffad2101381dbc4821ef1d152029e99d9f0996",
+        "sha256": "db3b2f901cf98df9a12bfa0771a6eb0b4e4207a9bacb43e020a4e5836d7e7640"
+      },
+      "result": {
+        "size": 656175072,
+        "md5": "46608b05bc6d6dd407ca06354e6df91f",
+        "sha1": "3b20e3e52ea976d7d410238ad40b4a7f4b218f61",
+        "sha256": "912ce664e21385716233b0fa6e6d95dfbcf13fc8b8826831ce67be5ab52c9af6"
+      }
+    }
+  ]
+}
